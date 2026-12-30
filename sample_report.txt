@@ -1,0 +1,25 @@
+PROCURE-TO-PAY | as of 2026-12-27 | synthetic data
+Invoice lines: 11 | matched: 5 | exceptions: 6 (45.45% matched)
+Total invoiced value: EUR 791.00 | exception-line value: EUR 446.00
+
+EXCEPTION QUEUE (review, not payment decisions)
+INV-03/1 PO-002/1 OVER_RECEIVED: over_received | EUR 45.00
+INV-04/1 PO-003/1 PRICE_MISMATCH: price_mismatch | EUR 156.00
+INV-05/1 PO-004/1 NO_RECEIPT: no_receipt, over_received | EUR 35.00
+INV-07/1 PO-005/1 OVER_ORDERED: over_ordered, over_received, price_mismatch | EUR 96.00
+INV-09/1 PO-007/1 SUPPLIER_MISMATCH: supplier_mismatch | EUR 90.00
+INV-10/1 PO-999/1 MISSING_PO: missing_po | EUR 24.00
+
+SUPPLIER SUMMARY
+SUP-C: 1/1 exception lines | EUR 156.00 exception-line value
+SUP-D: 1/2 exception lines | EUR 96.00 exception-line value
+SUP-X: 1/1 exception lines | EUR 90.00 exception-line value
+SUP-B: 1/2 exception lines | EUR 45.00 exception-line value
+SUP-A: 1/4 exception lines | EUR 35.00 exception-line value
+SUP-Y: 1/1 exception lines | EUR 24.00 exception-line value
+
+OPEN PO LINES (receipt backlog)
+PO-002/1 Cable: 3 units outstanding, EUR 22.50 | overdue
+PO-004/1 Bracket: 7 units outstanding, EUR 35.00 | overdue
+PO-006/1 Fastener: 10 units outstanding, EUR 25.00 | not due
+PO-008/1 Connector: 4 units outstanding, EUR 60.00 | not due
