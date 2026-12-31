@@ -1,0 +1,7 @@
+snapshot_date,invoice_id,invoice_line_no,supplier,po_id,po_line_no,invoice_date,age_days,primary_status,all_flags,invoice_value_cents,currency,suggested_review_teams,checks,review_status
+2026-12-27,INV-04,1,SUP-C,PO-003,1,2026-12-17,10,PRICE_MISMATCH,price_mismatch,15600,EUR,Purchasing / AP,Compare agreed unit price with invoice and PO,REVIEW_REQUIRED
+2026-12-27,INV-07,1,SUP-D,PO-005,1,2026-12-23,4,OVER_ORDERED,over_ordered; over_received; price_mismatch,9600,EUR,Purchasing / AP; Receiving / AP,Compare approved quantities and cumulative invoice claims; Compare received quantities and cumulative invoice claims; Compare agreed unit price with invoice and PO,REVIEW_REQUIRED
+2026-12-27,INV-09,1,SUP-X,PO-007,1,2026-12-25,2,SUPPLIER_MISMATCH,supplier_mismatch,9000,EUR,Purchasing / supplier master team,Verify approved supplier and order reference,REVIEW_REQUIRED
+2026-12-27,INV-03,1,SUP-B,PO-002,1,2026-12-14,13,OVER_RECEIVED,over_received,4500,EUR,Receiving / AP,Compare received quantities and cumulative invoice claims,REVIEW_REQUIRED
+2026-12-27,INV-05,1,SUP-A,PO-004,1,2026-12-18,9,NO_RECEIPT,no_receipt; over_received,3500,EUR,Receiving / AP,Check goods receipt record and delivery evidence; Compare received quantities and cumulative invoice claims,REVIEW_REQUIRED
+2026-12-27,INV-10,1,SUP-Y,PO-999,1,2026-12-26,1,MISSING_PO,missing_po,2400,EUR,Purchasing / AP,Verify PO reference and authorized non-PO policy,REVIEW_REQUIRED
