@@ -1,0 +1,106 @@
+{
+  "before": "2026-12-27",
+  "after": "2026-12-29",
+  "currency": "EUR",
+  "data_source": "deterministic synthetic snapshot comparison",
+  "before_exception_lines": 6,
+  "after_exception_lines": 6,
+  "before_flagged_value_cents": 44600,
+  "after_flagged_value_cents": 46100,
+  "changes": [
+    {
+      "invoice_id": "INV-03",
+      "invoice_line_no": 1,
+      "state": "NO_LONGER_FLAGGED",
+      "prior_flags": [
+        "over_received"
+      ],
+      "current_flags": [],
+      "prior_flagged_value_cents": 4500,
+      "current_flagged_value_cents": 0
+    },
+    {
+      "invoice_id": "INV-04",
+      "invoice_line_no": 1,
+      "state": "STILL_FLAGGED",
+      "prior_flags": [
+        "price_mismatch"
+      ],
+      "current_flags": [
+        "price_mismatch"
+      ],
+      "prior_flagged_value_cents": 15600,
+      "current_flagged_value_cents": 15600
+    },
+    {
+      "invoice_id": "INV-05",
+      "invoice_line_no": 1,
+      "state": "STILL_FLAGGED",
+      "prior_flags": [
+        "no_receipt",
+        "over_received"
+      ],
+      "current_flags": [
+        "no_receipt",
+        "over_received"
+      ],
+      "prior_flagged_value_cents": 3500,
+      "current_flagged_value_cents": 3500
+    },
+    {
+      "invoice_id": "INV-07",
+      "invoice_line_no": 1,
+      "state": "STILL_FLAGGED",
+      "prior_flags": [
+        "over_ordered",
+        "over_received",
+        "price_mismatch"
+      ],
+      "current_flags": [
+        "over_ordered",
+        "over_received",
+        "price_mismatch"
+      ],
+      "prior_flagged_value_cents": 9600,
+      "current_flagged_value_cents": 9600
+    },
+    {
+      "invoice_id": "INV-09",
+      "invoice_line_no": 1,
+      "state": "STILL_FLAGGED",
+      "prior_flags": [
+        "supplier_mismatch"
+      ],
+      "current_flags": [
+        "supplier_mismatch"
+      ],
+      "prior_flagged_value_cents": 9000,
+      "current_flagged_value_cents": 9000
+    },
+    {
+      "invoice_id": "INV-10",
+      "invoice_line_no": 1,
+      "state": "STILL_FLAGGED",
+      "prior_flags": [
+        "missing_po"
+      ],
+      "current_flags": [
+        "missing_po"
+      ],
+      "prior_flagged_value_cents": 2400,
+      "current_flagged_value_cents": 2400
+    },
+    {
+      "invoice_id": "INV-11",
+      "invoice_line_no": 1,
+      "state": "NEWLY_FLAGGED",
+      "prior_flags": [],
+      "current_flags": [
+        "no_receipt",
+        "over_received"
+      ],
+      "prior_flagged_value_cents": 0,
+      "current_flagged_value_cents": 6000
+    }
+  ]
+}
